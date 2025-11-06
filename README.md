@@ -28,7 +28,7 @@ Add your screenshot here (replace the path once you add the image file to the re
 ### Option A — Clone from Git (replace with your repo URL later)
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/AnusrutaD/note-app.git
 cd note-app
 yarn
 yarn dev
